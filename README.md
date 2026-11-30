@@ -4,7 +4,7 @@ A tiny desktop buddy for the moments when your fingers wander to your mouth.
 
 Nailvana is for people who bite their nails, chew their cuticles, pick at skin, or catch themselves doing that very specific "wait, why is my hand in my mouth again?" thing. It sits quietly in your system tray and gives you a gentle nudge when it notices the habit starting.
 
-No shame. No streak anxiety. Just a soft little reminder.
+No shame. No streak anxiety. Just a soft little reminder
 
 ## What it does
 
